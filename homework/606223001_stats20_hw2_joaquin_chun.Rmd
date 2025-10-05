@@ -1,0 +1,221 @@
+---
+title: "Stats 20, Fall 2025 -- Homework 2"
+author: "Joaquin Chun -- 606223001"
+date: "`r format(Sys.Date(), '%D')`"
+output:
+  pdf_document:
+    toc: true
+    toc_depth: '4'
+---
+
+## Question 1
+
+### (a)
+<!-- ENTER YOUR ANSWER BELOW -->
+“*I wonder how much of the box the triangle takes up? Two-thirds maybe?* The important thing to understand
+is that I’m not talking about this drawing of a triangle in a box. Nor am I talking about some metal triangle
+forming part of a girder system for a bridge. There’s no ulterior practical purpose here. I’m just playing.
+**That’s what math is — wondering, playing, amusing yourself with your imagination.**”
+— Paul Lockhart (from **A Mathematician's Lament**)
+
+### (b)
+<!-- ENTER YOUR ANSWER BELOW -->
+|Homework|Midterm|Final Exam|Final Project| Tears|
+|-------:|------:|---------:|------------:|-----:|
+|10%|30%|30%|30%|150%|
+### (c)
+<!-- ENTER YOUR ANSWER BELOW -->
+- Summer 2025
+  - Music
+    - Daniel Ceaser
+    - Frank Ocean
+    - J Boog
+  - Television
+    - Tenet
+    - Creed 1,2,3
+  - Books
+    - Flowers for Algernon
+    - When Breathe Becomes Air
+  - Video Games
+    - Peak
+    - League
+## Question 2
+
+### (a)
+<!-- ENTER YOUR ANSWER BELOW -->
+**First Video:** I think this is relavent to this class because machines follow a set of instructions.
+They will do the exact operation that you tell it to do. The machine just runs the code,
+it can not infer what you meant. I think the main take away is that for this class, we must
+right specific code that outlines exactly what we want to be done.
+
+**Second Video:** I think his is relavent to this class because machines don't do amiguity.
+If you want a specific output you can't give ambiguos instruction.
+### (b)
+<!-- ENTER YOUR ANSWER BELOW -->
+1. Grab a measuring cup/glass that can hold at least 6 ounces of liquid.
+2. Fill the measuring cup with 6 ounces of water
+3. Take the measuring cup to he coffe machine
+4. Open the lid to the resivior, normally located at the top rear
+5. Pour the 6 ounces of water from the mearsuring cup into the coffee machine's resivior
+6. Take a table spoon measuring spoon
+7. Us it to scoop out and fill the spoon with 1tbsp of coffee grounds.
+8. Pour the coffee grounds in the table spoon into the brewing basket on the coffee machine
+normally located at the top.
+9. Repeat steps 6-8 once more
+10. Turn on the brewing machine
+## Question 3
+
+### (a)
+<!-- COMPUTE THE QUANTITIES IN THE CODE CHUNK BELOW -->
+```{r Question 3a}
+(4 ** 7) / (13 ** 2)
+(132 ** (-5 / 4))
+9 + (3 * pi) - 3 + (6 / 2 * -1)
+```
+
+(i) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+96.94675
+(ii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+0.002235026
+(iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+12.42478
+### (b)
+<!-- COMPUTE THE QUANTITIES IN THE CODE CHUNK BELOW -->
+```{r Question 3b}
+log(54, base = 3)
+exp(2 * exp(sqrt(3)))
+(exp(pi) + exp(-pi)) / 2
+```
+
+(i) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+3.63093
+(ii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+81183.5
+(iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+11.59195
+### (c)
+<!-- COMPUTE THE QUANTITIES IN THE CODE CHUNK BELOW -->
+```{r Question 3c}
+117 %/% 17
+117 %% 17
+```
+
+(i) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+6
+(ii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+15
+## Question 4
+
+### (a)
+<!-- CREATE THE OBJECTS IN THE CODE CHUNK BELOW -->
+<!-- NAME THE OBJECTS EXACTLY AS STATED IN THE ASSIGNMENT -->
+```{r Question 4a}
+vol_2_3 <- pi * (2 ** 2) * 3
+vol_2_3
+```
+
+
+### (b)
+<!-- USE THE CODE CHUNK BELOW -->
+```{r Question 4b}
+vol_4_2 <- pi * (4 ** 2) * 2
+vol_4_2
+```
+
+
+## Question 5
+
+### (a)
+<!-- WRITE YOUR PSEUDOCODE BELOW -->
+p_hat = number of successes / number of trials
+z_prop = (p_hat - p_naut) / squareroot(p_naut(1 - p_naut) / n)
+
+### (b)
+
+<!-- WRITE YOUR CODE IN THE CODE CHUNK BELOW -->
+```{r Question 5b}
+# test inputs
+x <- 10
+n <- 25
+p0 <- 0.5
+### your code here###
+p <- x / n
+calc_z_prop <- function(p, p0, n) {
+  (p - p0) / sqrt(p0 * (1 - p0) / n)
+}
+z_prop <- calc_z_prop(p, p0, n)
+# verify that z_prop should be -1
+z_prop
+```
+
+### (c)
+<!-- USE THE CODE CHUNK BELOW -->
+```{r Question 5c}
+x <- 13
+n <- 22
+p <- x / n
+p0 <- .57
+z_prop <- calc_z_prop(p, p0, n)
+z_prop
+```
+
+### (d)
+<!-- ENTER YOUR ANSWER BELOW -->
+The cvalue of the Z-stat is -1/ This means that our sample proportion falls
+1 standard deviation below the mean proportion for number of sucesses. 
+### (e)
+<!-- USE THE CODE CHUNK BELOW -->
+```{r Question 5e}
+x <- 14
+n <- 38
+p <- x / n
+p0 <- .57
+z_prop <- calc_z_prop(p, p0, n)
+z_prop
+```
+<!-- ENTER YOUR EXPLANATION BELOW -->
+Our Z-stat went from 0.198 -> -2.509. As the sample proportion of residents in Centry City
+a smaller proportion prefered wafles. Comparing this to the expected prop our Z stats drops
+## Question 6
+
+<!-- USE THE CODE CHUNK BELOW -->
+
+```{r Question 6a}
+
+```
+
+## Question 7
+
+### (a)
+<!-- ENTER YOUR ANSWER BELOW -->
+
+### (b)
+<!-- ENTER YOUR ANSWER BELOW -->
+
+### (c)
+<!-- WRITE YOUR CODE -->
+```{r Question 7c}
+
+```
+
+### (d)
+<!-- USE THE CODE CHUNK BELOW -->
+```{r Question 7d}
+
+```
+
+(i) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+
+(ii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+
+(iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
+
+### (e)
+<!-- USE THE CODE CHUNK BELOW -->
+```{r Question 7e}
+
+```
+<!-- ENTER YOUR EXPLANATION BELOW -->
+
+## Question 8
+<!-- ENTER YOUR ANSWER BELOW -->

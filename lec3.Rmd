@@ -1,0 +1,56 @@
+---
+title: "Stats 20 Discussion 1"
+athor: "Joaquin Chun"
+date: "2025-10-3"
+output: pdf_document
+---
+
+```{r}
+# Set working directory
+setwd("/home/joaquin-chun/Documents/code/Stats20/discussion/d1")
+getwd()
+```
+
+# Load Data
+```{r}
+shoeSizeM <- read.csv("ShoeSizeM.csv")
+head(shoeSizeM, n = 5)
+```
+
+
+```{r}
+# Psudocode for calculating t-test statistic:
+# 1. Take x-bar, subtract mu_0
+# 2. Take square root of n, divide s by sqrt(n)
+# 3. Divide step 1 by step 2
+```
+
+# Constructing the test statistic
+```{r}
+(9.8 - 12) / (6.4 / sqrt(320))
+```
+
+# Objects
+```{r}
+my_name <- "Joaquin"
+neighbor_name <- "Sahitti"
+self_height <- 69.00
+```
+
+# New Task!
+```{r}
+# Defining Vars
+x_bar <- 9.8
+mu_0 <- 12
+n <- 320
+s <-6.4
+```
+
+```{r}
+tstat <- (x_bar - mu_0) / (s / sqrt(n))
+```
+
+```{r}
+# Show tstat
+tstat
+```
