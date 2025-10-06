@@ -23,6 +23,7 @@ forming part of a girder system for a bridge. There’s no ulterior practical pu
 |Homework|Midterm|Final Exam|Final Project| Tears|
 |-------:|------:|---------:|------------:|-----:|
 |10%|30%|30%|30%|150%|
+
 ### (c)
 <!-- ENTER YOUR ANSWER BELOW -->
 - Summer 2025
@@ -39,6 +40,7 @@ forming part of a girder system for a bridge. There’s no ulterior practical pu
   - Video Games
     - Peak
     - League
+
 ## Question 2
 
 ### (a)
@@ -50,6 +52,7 @@ right specific code that outlines exactly what we want to be done.
 
 **Second Video:** I think his is relavent to this class because machines don't do amiguity.
 If you want a specific output you can't give ambiguos instruction.
+
 ### (b)
 <!-- ENTER YOUR ANSWER BELOW -->
 1. Grab a measuring cup/glass that can hold at least 6 ounces of liquid.
@@ -63,6 +66,7 @@ If you want a specific output you can't give ambiguos instruction.
 normally located at the top.
 9. Repeat steps 6-8 once more
 10. Turn on the brewing machine
+
 ## Question 3
 
 ### (a)
@@ -79,6 +83,7 @@ normally located at the top.
 0.002235026
 (iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
 12.42478
+
 ### (b)
 <!-- COMPUTE THE QUANTITIES IN THE CODE CHUNK BELOW -->
 ```{r Question 3b}
@@ -93,6 +98,7 @@ exp(2 * exp(sqrt(3)))
 81183.5
 (iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
 11.59195
+
 ### (c)
 <!-- COMPUTE THE QUANTITIES IN THE CODE CHUNK BELOW -->
 ```{r Question 3c}
@@ -104,6 +110,7 @@ exp(2 * exp(sqrt(3)))
 6
 (ii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
 15
+
 ## Question 4
 
 ### (a)
@@ -162,7 +169,8 @@ z_prop
 ### (d)
 <!-- ENTER YOUR ANSWER BELOW -->
 The cvalue of the Z-stat is -1/ This means that our sample proportion falls
-1 standard deviation below the mean proportion for number of sucesses. 
+1 standard deviation below the mean proportion for number of sucesses.
+
 ### (e)
 <!-- USE THE CODE CHUNK BELOW -->
 ```{r Question 5e}
@@ -176,6 +184,7 @@ z_prop
 <!-- ENTER YOUR EXPLANATION BELOW -->
 Our Z-stat went from 0.198 -> -2.509. As the sample proportion of residents in Centry City
 a smaller proportion prefered wafles. Comparing this to the expected prop our Z stats drops
+
 ## Question 6
 
 <!-- USE THE CODE CHUNK BELOW -->
@@ -208,6 +217,7 @@ remaining ammount is 0.
 1 - 1 = 0
 
 Quaters = 1, Dimes = 2, Pennies = 2
+
 ### (b)
 <!-- ENTER YOUR ANSWER BELOW -->
 **Pseudocode**
@@ -223,6 +233,7 @@ while amount is greater than 0
 
 Note this alg only works assuming that value is positive and that we have a
 denomination that is 1
+
 ### (c)
 <!-- WRITE YOUR CODE -->
 ```{r Question 7c}
@@ -280,6 +291,7 @@ min_coins_simple(denominations, 137)
 7
 (iii) <!-- ENTER YOUR ANSWER TO THE RIGHT OF THIS OR BELOW -->
 8
+
 ### (e)
 <!-- USE THE CODE CHUNK BELOW -->
 ```{r Question 7e}
@@ -313,8 +325,10 @@ This means we can a max amt of 6 coins for a value < 24. Since we are limited to
 solutions 
 25 + 25 + 25 + 10 + 10 + 1 + 1 + 1 + 1 = 99
 25 + 25 + 25 + 10 +  5 + 1 + 1 + 1 + 1 = 94
+
 ## Question 8
 <!-- ENTER YOUR ANSWER BELOW -->
 **Class Goals**
+
 - To get an A in the class
 - To "pass" so that I can declare the Stats minor and start taking the 100 and 101 series
